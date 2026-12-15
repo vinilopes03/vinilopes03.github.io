@@ -1,8 +1,5 @@
 # Personal academic website
 
-Single-page static site (plain HTML + CSS, no build step), modeled on
-[brendacnogueira.github.io](https://brendacnogueira.github.io/).
-
 ## Files
 
 | Path | What it is |
